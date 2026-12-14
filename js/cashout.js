@@ -14,10 +14,9 @@ document.getElementById('withdraw-btn')
             return
         };
 
-        const currentBalance = document.getElementById('balance');
-        const balance = currentBalance.innerText;
+        const currentBalance = getBalance();
 
-        const newBalance = Number(balance) - Number(cashoutAmount);
+        const newBalance = currentBalance - Number(cashoutAmount);
 
         if (newBalance < 0) {
             alert('invalid amount!');
@@ -25,6 +24,6 @@ document.getElementById('withdraw-btn')
         }
         else {
             alert('cashout successful!');
-            currentBalance.innerText = newBalance;
+            setnNwBalance(newBalance);
         };
     });
