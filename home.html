@@ -30,12 +30,12 @@
                 <img src="/assets/Logo.png" alt="">
             </div>
             <div class="">
-                <h1 class="text-2xl font-bold -mt-1 ml-1">$45000</h1>
+                <h1 class="text-2xl font-bold -mt-1 ml-1">$<span id="balance">45000</span></h1>
                 <p class="opacity-70 -mr-10">Available Balance</p>
             </div>
         </div>
         <div class="right">
-            <button class="btn w-[18vh] h-[3vw]"> <a href="./login.html" class="opacity-50"><i
+            <button class="btn w-[18vh] h-[40px]"> <a href="./login.html" class="opacity-50"><i
                         class="fa-solid fa-arrow-right-from-bracket"></i> Logout</a></button>
         </div>
     </header>
@@ -71,8 +71,29 @@
             <img src="./assets/opt-6.png" alt="">
             <p>Transactions</p>
         </button>
-     
     </section>
+
+    <section class="w-10/12 mx-auto mt-8">
+        <h2 class="text-2xl font-bold">Cash Out</h2>
+        <div class="card bg-base-100 w-full max-w-sm shrink-0 mx-auto mt-4 rounded-3xl">
+            <div class="card-body">
+                <fieldset class="fieldset">
+                    <label class="label text-neutral text-[16px] opacity-50">Agent Number</label>
+                    <input type="text" id="agent-number" class="input bg-base-200 rounded-3xl"
+                        placeholder="Enter 11 digit number" />
+                    <label class="label text-neutral text-[16px] opacity-50">Amount</label>
+                    <input type="number" id="cashout-amount" class="input bg-base-200 rounded-3xl"
+                        placeholder="Enter amount to withdraw" />
+                    <label class="label text-neutral text-[16px] opacity-50">Pin Number</label>
+                    <input type="password" id="pin" maxlength="4" minlength="4" class="input bg-base-200 rounded-3xl"
+                        placeholder="Enter 4 digit pin number" />
+                    <button id="withdraw-btn" class="btn btn-primary mt-4 rounded-3xl">Withdraw Money</button>
+                </fieldset>
+            </div>
+        </div>
+    </section>
+
+    <script src="./js/cashout.js"></script>
 </body>
 
 </html>
