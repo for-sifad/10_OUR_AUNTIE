@@ -52,7 +52,10 @@ document.getElementById('add-money-btn')
             </div>
             `;
 
+            if(historyContainer.innerText === 'No Histry!!'){
             historyContainer.innerText = '';
+            };
+            
             historyContainer.appendChild(newHistory);
         };
     });
