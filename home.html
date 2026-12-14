@@ -47,15 +47,15 @@
     </section>
 
     <section class="w-10/12 mx-auto grid grid-cols-3 gap-3">
-        <button class="btn btn-primary btn-soft flex-col h-full w-[115px] py-4 rounded-xl">
+        <button onclick="showOnly('add-money')" class="btn btn-primary btn-soft flex-col h-full w-[115px] py-4 rounded-xl">
             <img src="./assets/opt-1.png" alt="">
             <p>Add Money</p>
         </button>
-        <button class="btn btn-primary btn-soft flex-col h-full w-[115px] py-4 rounded-xl">
+        <button onclick="showOnly('cashout')" class="btn btn-primary btn-soft flex-col h-full w-[115px] py-4 rounded-xl">
             <img src="./assets/opt-2.png" alt="">
             <p>Cashout</p>
         </button>
-        <button class="btn btn-primary btn-soft flex-col h-full w-[115px] py-4 rounded-xl">
+        <button onclick="showOnly('send-money')" class="btn btn-primary btn-soft flex-col h-full w-[115px] py-4 rounded-xl">
             <img src="./assets/opt-3.png" alt="">
             <p>Transfer</p>
         </button>
@@ -67,7 +67,7 @@
             <img src="./assets/opt-5.png" alt="">
             <p>Pay Bill</p>
         </button>
-        <button class="btn btn-primary btn-soft flex-col h-full w-[115px] py-4 rounded-xl">
+        <button onclick="showOnly('transfer-money')" class="btn btn-primary btn-soft flex-col h-full w-[115px] py-4 rounded-xl">
             <img src="./assets/opt-6.png" alt="">
             <p>Transactions</p>
         </button>
@@ -100,7 +100,7 @@
         </div>
     </section>
 
-    <section id="cashout" class="w-10/12 mx-auto mt-8">
+    <section id="cashout" class="w-10/12 mx-auto mt-8 hidden">
         <h2 class="text-2xl font-bold">Cash Out</h2>
         <div class="card bg-base-100 w-full max-w-sm shrink-0 mx-auto mt-4 rounded-3xl">
             <div class="card-body">
@@ -120,7 +120,7 @@
         </div>
     </section>
     
-    <section id="transfer-money" class="w-10/12 mx-auto mt-8">
+    <section id="send-money" class="w-10/12 mx-auto mt-8 hidden">
         <h2 class="text-2xl font-bold">Transfer Money</h2>
         <div class="card bg-base-100 w-full max-w-sm shrink-0 mx-auto mt-4 rounded-3xl">
             <div class="card-body">
@@ -140,7 +140,7 @@
         </div>
     </section>
 
-     <section id="transfer-money" class="w-10/12 mx-auto mt-8 pb-10">
+     <section id="transfer-money" class="w-10/12 mx-auto mt-8 pb-10 hidden">
         <h2 class="text-2xl font-bold">Transaction History</h2>
         <div id="history-container" class="card w-full max-w-sm shrink-0 mx-auto mt-4">
             <h2 class="text-lg font-senibold opacity-70 mb-4">No Histry!!</h2>
