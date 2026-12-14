@@ -1,11 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="shortcut icon" href="./assets//Logo.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Coptic&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <title>Expolre Auntie</title>
+
+    <style>
+        .outfit {
+            font-family: "Outfit", sans-serif;
+        }
+    </style>
 </head>
-<body>
-    home page
+
+<body class="outfit min-h-screen  max-w-md bg-base-200 mx-auto">
+    <header class="w-10/12 flex mx-auto pt-8 pb-4 border-b-2 border-base-300">
+        <div class="left flex">
+            <div class="w-2/9">
+                <img src="/assets/Logo.png" alt="">
+            </div>
+            <div class="">
+                <h1 class="text-2xl font-bold -mt-1 ml-1">$45000</h1>
+                <p class="opacity-70 -mr-10">Available Balance</p>
+            </div>
+        </div>
+        <div class="right">
+            <button class="btn w-[18vh] h-[3vw]"> <a href="./login.html" class="opacity-50"><i
+                        class="fa-solid fa-arrow-right-from-bracket"></i> Logout</a></button>
+        </div>
+    </header>
+
+    <section class="w-10/12 mx-auto my-8">
+        <h3 class="text-3xl font-bold mb-3">Welcome to Pay<span class="text-[#7460FF]">oo</span></h3>
+        <p class="text-md opacity-50 font-medium">Enjoy easy and convenient financial services with us. Cashout charge
+            is low and </p>
+    </section>
+
+    <section class="w-10/12 mx-auto grid grid-cols-3 gap-3">
+        <button class="btn btn-primary btn-soft flex-col h-full w-[115px] py-4 rounded-xl">
+            <img src="./assets/opt-1.png" alt="">
+            <p>Add Money</p>
+        </button>
+        <button class="btn btn-primary btn-soft flex-col h-full w-[115px] py-4 rounded-xl">
+            <img src="./assets/opt-2.png" alt="">
+            <p>Cashout</p>
+        </button>
+        <button class="btn btn-primary btn-soft flex-col h-full w-[115px] py-4 rounded-xl">
+            <img src="./assets/opt-3.png" alt="">
+            <p>Transfer</p>
+        </button>
+        <button class="btn btn-primary btn-soft flex-col h-full w-[115px] py-4 rounded-xl">
+            <img src="./assets/opt-4.png" alt="">
+            <p>Get Bonus</p>
+        </button>
+        <button class="btn btn-primary btn-soft flex-col h-full w-[115px] py-4 rounded-xl">
+            <img src="./assets/opt-5.png" alt="">
+            <p>Pay Bill</p>
+        </button>
+        <button class="btn btn-primary btn-soft flex-col h-full w-[115px] py-4 rounded-xl">
+            <img src="./assets/opt-6.png" alt="">
+            <p>Transactions</p>
+        </button>
+     
+    </section>
 </body>
+
 </html>
