@@ -74,6 +74,33 @@
     </section>
 
     <section class="w-10/12 mx-auto mt-8">
+        <h2 class="text-2xl font-bold">Add Money</h2>
+        <div class="card bg-base-100 w-full max-w-sm shrink-0 mx-auto mt-4 rounded-3xl">
+            <div class="card-body">
+                <fieldset class="fieldset">
+                    <label class="label text-neutral text-[16px] opacity-50">Select A Bank</label>
+                    <select id="selece-bank" class="select bg-base-200 rounded-3xl opacity-50">
+                        <option disabled selected>Select back</option>
+                        <option value="DBBL">DBBL</option>
+                        <option value="IBBL">IBBL</option>
+                        <option value="CITY">CITY BANK</option>
+                    </select>
+                    <label class="label text-neutral text-[16px] opacity-50">Bank Account Number</label>
+                    <input type="text" id="bank-account" class="input bg-base-200 rounded-3xl"
+                        placeholder="Enter 11 digit account number" />
+                    <label class="label text-neutral text-[16px] opacity-50">Amount to Add</label>
+                    <input type="number" id="add-account" class="input bg-base-200 rounded-3xl"
+                        placeholder="Add Amount to withdraw" />
+                    <label class="label text-neutral text-[16px] opacity-50">Pin Number</label>
+                    <input type="password" id="send-money-pin" maxlength="4" minlength="4" class="input bg-base-200 rounded-3xl"
+                        placeholder="Enter 4 digit pin number" />
+                    <button id="send-money-btn" class="btn btn-primary mt-4 rounded-3xl">Add Money</button>
+                </fieldset>
+            </div>
+        </div>
+    </section>
+
+    <section class="w-10/12 mx-auto mt-8">
         <h2 class="text-2xl font-bold">Cash Out</h2>
         <div class="card bg-base-100 w-full max-w-sm shrink-0 mx-auto mt-4 rounded-3xl">
             <div class="card-body">
