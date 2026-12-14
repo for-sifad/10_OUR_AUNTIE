@@ -73,7 +73,7 @@
         </button>
     </section>
 
-    <section class="w-10/12 mx-auto mt-8">
+    <section id="add-money" class="w-10/12 mx-auto mt-8">
         <h2 class="text-2xl font-bold">Add Money</h2>
         <div class="card bg-base-100 w-full max-w-sm shrink-0 mx-auto mt-4 rounded-3xl">
             <div class="card-body">
@@ -100,7 +100,7 @@
         </div>
     </section>
 
-    <section class="w-10/12 mx-auto mt-8">
+    <section id="cashout" class="w-10/12 mx-auto mt-8">
         <h2 class="text-2xl font-bold">Cash Out</h2>
         <div class="card bg-base-100 w-full max-w-sm shrink-0 mx-auto mt-4 rounded-3xl">
             <div class="card-body">
@@ -119,8 +119,29 @@
             </div>
         </div>
     </section>
-
+    
+    <section id="transfer-money" class="w-10/12 mx-auto mt-8">
+        <h2 class="text-2xl font-bold">Transfer Money</h2>
+        <div class="card bg-base-100 w-full max-w-sm shrink-0 mx-auto mt-4 rounded-3xl">
+            <div class="card-body">
+                <fieldset class="fieldset">
+                    <label class="label text-neutral text-[16px] opacity-50">User Account Number</label>
+                    <input type="text" id="user-number" class="input bg-base-200 rounded-3xl"
+                        placeholder="Enter 11 digit number" />
+                    <label class="label text-neutral text-[16px] opacity-50">Amount</label>
+                    <input type="number" id="transfer-amount" class="input bg-base-200 rounded-3xl"
+                        placeholder="Enter amount to transfer" />
+                    <label class="label text-neutral text-[16px] opacity-50">Pin Number</label>
+                    <input type="password" id="transfer-pin" maxlength="4" minlength="4" class="input bg-base-200 rounded-3xl"
+                        placeholder="Enter 4 digit pin number" />
+                    <button id="transfer-btn" class="btn btn-primary mt-4 rounded-3xl">Send Now</button>
+                </fieldset>
+            </div>
+        </div>
+    </section>
+    
     <script src="./js//machine.js"></script>
+    <script src="./js/transfer.js"></script>
     <script src="./js/add-money.js"></script>
     <script src="./js/cashout.js"></script>
 </body>
