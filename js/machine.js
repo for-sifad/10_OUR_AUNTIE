@@ -9,7 +9,7 @@ function getBalance() {
     return Number(balance);
 };
 
-function setnNwBalance(newBalance) {
+function setNewBalance(newBalance) {
     const currentBalance = document.getElementById('balance');
     currentBalance.innerText = newBalance;
     return currentBalance;

@@ -8,6 +8,12 @@ document.getElementById('withdraw-btn')
         };
 
         const cashoutAmount = getValueById('cashout-amount');
+
+        if (cashoutAmount < 500) {
+            alert('Minimum 500tk.');
+            return;
+        };
+
         const pin = getValueById('pin');
         if (pin !== '1234') {
             alert('invalid pin!');
@@ -16,7 +22,8 @@ document.getElementById('withdraw-btn')
 
         const currentBalance = getBalance();
 
-        const newBalance = currentBalance - Number(cashoutAmount);
+        const fee = 18.50 / 1000;
+        const newBalance = currentBalance - Number(cashoutAmount) - Number(cashoutAmount* fee);
 
         if (newBalance < 0) {
             alert('invalid amount!');
@@ -24,6 +31,6 @@ document.getElementById('withdraw-btn')
         }
         else {
             alert('cashout successful!');
-            setnNwBalance(newBalance);
+            setNewBalance(newBalance);
         };
     });
